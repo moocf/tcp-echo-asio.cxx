@@ -1,0 +1,30 @@
+{
+  "name": "tcp-echo-asio.cxx",
+  "version": "1.0.0",
+  "description": "A multi-echo supporting TCP echo server and client, using Boost Asio.",
+  "keywords": [
+    "cxx",
+    "program",
+    "tcp",
+    "echo",
+    "server",
+    "client",
+    "boost",
+    "asio"
+  ],
+  "homepage": "https://github.com/moocf/tcp-echo-asio.cxx#readme",
+  "bugs": {
+    "url": "https://github.com/moocf/tcp-echo-asio.cxx/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moocf/tcp-echo-asio.cxx.git"
+  },
+  "license": "MIT",
+  "author": "wolfram77@gmail.com",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "exit"
+  }
+}
